@@ -1,6 +1,6 @@
 # zenedit
 zen browser configurations for dark mode 
-compatible with zen browser latest Version 1.24.3b
+compatible with zen browser latest Version 1.25b
 <br>
 <hr>
 
