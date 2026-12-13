@@ -337,6 +337,7 @@
   & .zen-toast {
     & label{
       color: #181825;
+      
     }
   }
 }
@@ -344,6 +345,7 @@
   & .zen-toast {
     & button{
     color: #1e1e1e !important;
+    background: #eba0ac !important;
     }
   }
 }
